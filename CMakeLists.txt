@@ -19,6 +19,7 @@ qt_add_library(qtsensors_sensorfw MODULE
     sensorfwlightsensor.cpp sensorfwlightsensor.h
     sensorfwmagnetometer.cpp sensorfwmagnetometer.h
     sensorfworientationsensor.cpp sensorfworientationsensor.h
+    sensorfwpressuresensor.cpp sensorfwpressuresensor.h
     sensorfwproximitysensor.cpp sensorfwproximitysensor.h
     sensorfwrotationsensor.cpp sensorfwrotationsensor.h
     sensorfwsensorbase.cpp sensorfwsensorbase.h

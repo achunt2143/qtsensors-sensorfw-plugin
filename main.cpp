@@ -13,6 +13,7 @@
 #include "sensorfwgyroscope.h"
 #include "sensorfwlightsensor.h"
 #include "sensorfwlidsensor.h"
+#include "sensorfwpressuresensor.h"
 
 #include <QtSensors/qsensorplugin.h>
 #include <QtSensors/qsensorbackend.h>
@@ -68,6 +69,8 @@ public:
             return new SensorfwLightSensor(sensor);
         if (sensor->identifier() == SensorfwIrProximitySensor::id)
             return new SensorfwIrProximitySensor(sensor);
+        if (sensor->identifier() == SensorfwPressureSensor::id)
+            return new SensorfwPressureSensor(sensor);
         return 0;
     }
 };
